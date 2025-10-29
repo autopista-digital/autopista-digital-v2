@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "dashboard-hero",
+      "description": "Abstract technological background for dashboard hero section.",
+      "imageUrl": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzU4NTg1NzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "report-chart-1",
+      "description": "Placeholder for a business chart in the report.",
+      "imageUrl": "https://images.unsplash.com/photo-1504607798333-52a30db54a5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXNpbmVzcyUyMGNoYXJ0fGVufDB8fHx8fDE3NTg2ODIxODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business chart"
+    },
+    {
+      "id": "report-chart-2",
+      "description": "Another placeholder for a business chart.",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8fDE3NTg1OTIxNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Placeholder for a user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODUxMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Placeholder for another user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8fDE3NTg2NDA3MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "Placeholder for a third user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1624395213043-fa2e123b2656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODI4MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-member-1",
+      "description": "Placeholder for a team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1581065178047-8ee15951ede6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODIwMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "team-member-2",
+      "description": "Placeholder for a second team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1444718070663-99afd7176287?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHBlcnNvbnxlbnwwfHx8fDE3NTg1OTQ3NjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business person"
+    },
+    {
+      "id": "team-member-3",
+      "description": "Placeholder for a third team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1589652739890-77a7733b8a23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwZXhwZXJ0fGVufDB8fHx8fDE3NTg2ODE4ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech expert"
+    },
+    {
+      "id": "landing-hero-image",
+      "description": "Cinematic and abstract futuristic image showing a luminous data highway flowing through a digital landscape. It visualizes graphs, strategy nodes, and dynamically forming neural connections, representing intelligence and digital transformation. Minimalist and elegant style, with a blue and white color palette.",
+      "imageUrl": "https://storage.googleapis.com/gemini-studio-images/34e0156d-1b33-4a5f-8d48-356c1d02c892.jpg",
+      "imageHint": "futuristic data highway"
+    }
+  ]
+}

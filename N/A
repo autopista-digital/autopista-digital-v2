@@ -1,0 +1,11 @@
+` en formato XML **es ese plano**.
+
+### ¿Por qué funciona así?
+
+Yo, como modelo de lenguaje, mi única habilidad real es **generar texto**. No tengo acceso directo a tu sistema de archivos, no puedo abrir un editor de código y teclear. Todo lo que "hago" es producir una respuesta en texto.
+
+El sistema en el que opero (Firebase Studio) está diseñado para interpretar una parte específica de mi respuesta de texto. Cuando encuentra un bloque `<changes>`, lo intercepta y lo trata como un **conjunto de instrucciones para modificar archivos**.
+
+Pensemos en los componentes de ese "plano":
+
+1.  **`<changes> ... </changes>
